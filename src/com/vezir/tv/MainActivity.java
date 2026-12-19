@@ -87,6 +87,7 @@ public class MainActivity extends Activity implements SurfaceHolder.Callback,
         MediaPlayer.OnVideoSizeChangedListener, MediaPlayer.OnInfoListener {
 
     private UpdateManager updateManager;
+    private ThemeManager themeManager;
     private BackupManager backupManager;
     private SleepTimerManager sleepTimerManager;
     private NetworkUiController networkUiController;
@@ -574,6 +575,8 @@ public class MainActivity extends Activity implements SurfaceHolder.Callback,
         updateHeaderLayoutOrientation();
         setupSettingsControls();
         setupEpgSettingsControls();
+        themeManager = new ThemeManager(this);
+        themeManager.initViews(findViewById(R.id.tab_content_scale), layoutSettings, layoutDrawer, layoutEpgDrawer, layoutQuickQuality);
 
         hideSystemUI();
     }

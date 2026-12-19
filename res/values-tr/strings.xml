@@ -321,4 +321,12 @@
     <string name="q_live_audio_fmt">📻 Canlı Ses Akışı • %s</string>
     <string name="q_live_video_fmt">📺 Canlı: %1$s • %2$s</string>
     <string name="q_audio_only_desc">Sadece Ses (Video Kapalı)</string>
+    <string name="theme_header">RENK TEMASI:</string>
+    <string name="theme_desc">Yüksek kontrastlı hazır paletlerden birini seçin (yazılar her zaman okunaklı kalır).</string>
+    <string name="theme_blue">🔵 Gece Mavisi</string>
+    <string name="theme_green">🟢 Zümrüt Yeşil</string>
+    <string name="theme_gold">🟡 Kraliyet Altın</string>
+    <string name="theme_red">🔴 Yakut Kırmızı</string>
+    <string name="theme_oled">⚫ Saf Siyah (OLED)</string>
+    <string name="theme_applied_toast">Tema uygulandı: %s</string>
 </resources>

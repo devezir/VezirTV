@@ -321,4 +321,12 @@
     <string name="q_live_audio_fmt">📻 Аудио • %s</string>
     <string name="q_live_video_fmt">📺 Эфир: %1$s • %2$s</string>
     <string name="q_audio_only_desc">Только звук (Видео выкл)</string>
+    <string name="theme_header">ЦВЕТОВАЯ ТЕМА:</string>
+    <string name="theme_desc">Выберите готовую контрастную палитру.</string>
+    <string name="theme_blue">🔵 Ночной синий</string>
+    <string name="theme_green">🟢 Изумрудный</string>
+    <string name="theme_gold">🟡 Королевский золотой</string>
+    <string name="theme_red">🔴 Рубиновый</string>
+    <string name="theme_oled">⚫ Чёрный (OLED)</string>
+    <string name="theme_applied_toast">Тема применена: %s</string>
 </resources>

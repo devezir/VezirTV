@@ -321,4 +321,12 @@
     <string name="q_live_audio_fmt">📻 Audio Live • %s</string>
     <string name="q_live_video_fmt">📺 Live : %1$s • %2$s</string>
     <string name="q_audio_only_desc">Audio seul (Vidéo coupée)</string>
+    <string name="theme_header">THÈME DE COULEUR :</string>
+    <string name="theme_desc">Choisissez une palette à contraste élevé.</string>
+    <string name="theme_blue">🔵 Bleu Nuit</string>
+    <string name="theme_green">🟢 Vert Émeraude</string>
+    <string name="theme_gold">🟡 Or Royal</string>
+    <string name="theme_red">🔴 Rouge Rubis</string>
+    <string name="theme_oled">⚫ Noir Pur (OLED)</string>
+    <string name="theme_applied_toast">Thème appliqué : %s</string>
 </resources>

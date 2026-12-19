@@ -321,4 +321,12 @@
     <string name="q_live_audio_fmt">📻 直播音频 • %s</string>
     <string name="q_live_video_fmt">📺 直播: %1$s • %2$s</string>
     <string name="q_audio_only_desc">仅音频 (视频关闭)</string>
+    <string name="theme_header">颜色主题:</string>
+    <string name="theme_desc">选择高对比度预设配色方案。</string>
+    <string name="theme_blue">🔵 夜空蓝</string>
+    <string name="theme_green">🟢 祖母绿</string>
+    <string name="theme_gold">🟡 皇家金</string>
+    <string name="theme_red">🔴 宝石红</string>
+    <string name="theme_oled">⚫ 纯黑 (OLED)</string>
+    <string name="theme_applied_toast">已应用主题: %s</string>
 </resources>

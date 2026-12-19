@@ -321,4 +321,12 @@
     <string name="q_live_audio_fmt">📻 लाइव ऑडियो • %s</string>
     <string name="q_live_video_fmt">📺 लाइव: %1$s • %2$s</string>
     <string name="q_audio_only_desc">केवल ऑडियो (वीडियो बंद)</string>
+    <string name="theme_header">रंग थीम:</string>
+    <string name="theme_desc">उच्च कंट्रास्ट वाली तैयार थीम चुनें।</string>
+    <string name="theme_blue">🔵 नाइट ब्लू</string>
+    <string name="theme_green">🟢 एमराल्ड ग्रीन</string>
+    <string name="theme_gold">🟡 रॉयल गोल्ड</string>
+    <string name="theme_red">🔴 रूबी रेड</string>
+    <string name="theme_oled">⚫ प्योर ब्लैक (OLED)</string>
+    <string name="theme_applied_toast">थीम लागू: %s</string>
 </resources>

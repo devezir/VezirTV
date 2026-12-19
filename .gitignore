@@ -60,6 +60,7 @@ create_banner.py
 # Geçici ve medya dosyaları
 gereksiz/
 ss/
+play_store_assets/
 ~$*
 *.mp4
 *.log

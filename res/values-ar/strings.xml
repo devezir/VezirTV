@@ -321,4 +321,12 @@
     <string name="q_live_audio_fmt">📻 صوت مباشر • %s</string>
     <string name="q_live_video_fmt">📺 مباشر: %1$s • %2$s</string>
     <string name="q_audio_only_desc">صوت فقط (بدون فيديو)</string>
+    <string name="theme_header">سمة الألوان:</string>
+    <string name="theme_desc">اختر لوحة ألوان جاهزة عالية التباين.</string>
+    <string name="theme_blue">🔵 أزرق ليلي</string>
+    <string name="theme_green">🟢 أخضر زمردي</string>
+    <string name="theme_gold">🟡 ذهبي ملكي</string>
+    <string name="theme_red">🔴 أحمر ياقوتي</string>
+    <string name="theme_oled">⚫ أسود نقي (OLED)</string>
+    <string name="theme_applied_toast">تم تطبيق السمة: %s</string>
 </resources>

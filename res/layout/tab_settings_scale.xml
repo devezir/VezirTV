@@ -206,6 +206,80 @@
                         style="@style/TvSettingsButton.Row"
                         android:text="@string/osd_manual" />
                 </LinearLayout>
+
+                <!-- RENK TEMASI (5 Hazır Yüksek Kontrastlı Tema Paleti) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="16dp">
+
+                    <TextView
+                        style="@style/TvSectionHeader"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/theme_header" />
+
+                    <TextView
+                        android:id="@+id/tv_theme_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_blue_light"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:text="@string/theme_blue" />
+                </LinearLayout>
+
+                <TextView
+                    style="@style/TvSectionSubtitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="8dp"
+                    android:text="@string/theme_desc" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <Button
+                        android:id="@+id/btn_theme_blue"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/theme_blue"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_theme_green"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/theme_green" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <Button
+                        android:id="@+id/btn_theme_gold"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/theme_gold"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_theme_red"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/theme_red" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btn_theme_oled"
+                    style="@style/TvSettingsButton.Full"
+                    android:text="@string/theme_oled" />
             </LinearLayout>
         </ScrollView>
 

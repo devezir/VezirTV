@@ -89,11 +89,10 @@
                         android:layout_marginTop="3dp" />
 
                     <TextView
+                        style="@style/TvLinkText"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="@string/about_privacy"
-                        android:textColor="@color/accent_blue"
-                        android:textSize="10sp"
                         android:layout_marginTop="4dp" />
                 </LinearLayout>
             </LinearLayout>
