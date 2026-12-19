@@ -14,7 +14,7 @@ jdk_bin = r"C:\Users\Vezir\tools\jdk-21\bin"
 sdk_root = r"C:\Users\Vezir\AppData\Local\Android\Sdk"
 
 aapt2 = os.path.join(sdk_root, "build-tools", "35.0.0", "aapt2.exe")
-android_jar = os.path.join(sdk_root, "platforms", "android-35", "android.jar")
+android_jar = os.path.join(sdk_root, "platforms", "android-36", "android.jar")
 r8_jar = os.path.join(tools_dir, "r8.jar")
 bundletool_jar = os.path.join(tools_dir, "bundletool.jar")
 signer_jar = os.path.join(tools_dir, "uber-apk-signer.jar")
@@ -93,7 +93,7 @@ manifest_content = re.sub(r'android:versionName="[^"]+"', f'android:versionName=
 
 with open(manifest_file, "w", encoding="utf-8") as f:
     f.write(manifest_content)
-print(f"[*] AndroidManifest.xml synced: package=com.vezir.tv, versionCode={cur_vc}, versionName={cur_vn}, targetSdk=35")
+print(f"[*] AndroidManifest.xml synced: package=com.vezir.tv, versionCode={cur_vc}, versionName={cur_vn}, targetSdk=36")
 
 os.chdir(base_dir)
 
@@ -109,7 +109,7 @@ if not ks_pass and os.path.exists(ks_pass_file):
         pass
 
 # 3. Compile Resources
-print("\n[1/6] Compiling Android resources with AAPT2 (SDK 35)...")
+print("\n[1/6] Compiling Android resources with AAPT2 (SDK 36)...")
 res_zip = os.path.join(base_dir, "compiled_res.zip")
 if os.path.exists(res_zip):
     os.remove(res_zip)
@@ -342,7 +342,7 @@ for tmp in [base_apk, proto_apk, module_zip]:
         os.remove(tmp)
 
 print("\n" + "=" * 60)
-print(f"BUILD FINISHED! com.vezir.tv v{cur_vn} (vc:{cur_vc}, targetSdk:35)")
+print(f"BUILD FINISHED! com.vezir.tv v{cur_vn} (vc:{cur_vc}, targetSdk:36)")
 for label, (latest_path, rel_path, size) in results.items():
     print(f"\n--- {label} ---")
     print(f"Latest:   {latest_path}")
