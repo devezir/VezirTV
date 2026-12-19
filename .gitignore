@@ -58,6 +58,8 @@ update_user_description.py
 create_banner.py
 
 # Geçici ve medya dosyaları
+gereksiz/
+ss/
 ~$*
 *.mp4
 *.log
