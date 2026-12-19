@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/tab_content_scale"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="4dp"
+                android:paddingBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textColor="@color/accent_blue"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:text="@string/scale_header" />
+
+                    <TextView
+                        android:id="@+id/tv_scale_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_green"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:text="@string/scale_auto_short" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_gray"
+                    android:textSize="11sp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/scale_desc" />
+
+                <Button
+                    android:id="@+id/btn_scale_auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:text="@string/scale_auto"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/accent_green"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Row 1: %60 (Ultra Mikro) | %80 (Kompakt) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <Button
+                        android:id="@+id/btn_scale_60"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/scale_60"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_scale_80"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/scale_80" />
+                </LinearLayout>
+
+                <!-- Row 2: %100 (Standart) | %125 (Orta-Büyük / Tablet) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <Button
+                        android:id="@+id/btn_scale_100"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/scale_100"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_scale_125"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/scale_125" />
+                </LinearLayout>
+
+                <!-- Row 3: %150 (Büyük / Salon TV) | %175 (Dev / 75"+ TV) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <Button
+                        android:id="@+id/btn_scale_150"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/scale_150"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_scale_175"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/scale_175" />
+                </LinearLayout>
+
+                <!-- Row 4: %200 (Maksimum Erişilebilirlik / 4m+ Uzak TV) -->
+                <Button
+                    android:id="@+id/btn_scale_200"
+                    style="@style/TvSettingsButton.Full"
+                    android:text="@string/scale_200" />
+
+                <!-- Ayırıcı Çizgi -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#21262d"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- OSD Gösterim Süresi Bölümü -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textColor="@color/accent_blue"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:text="@string/osd_header" />
+
+                    <TextView
+                        android:id="@+id/tv_osd_timeout_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_green"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:text="@string/osd_3s_short" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_gray"
+                    android:textSize="11sp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/osd_desc" />
+
+                <!-- Row 1: 2 sn | 3 sn | 5 sn -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <Button
+                        android:id="@+id/btn_osd_timeout_2"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/osd_2s"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_osd_timeout_3"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/osd_3s"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_osd_timeout_5"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/osd_5s" />
+                </LinearLayout>
+
+                <!-- Row 2: 10 sn | Süresiz (Manuel Kapanış) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_osd_timeout_10"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/osd_10s"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_osd_timeout_0"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/osd_manual" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Tab 4: UYKU ZAMANLAYICISI (Default Gone, ScrollView) -->

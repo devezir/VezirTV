@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/tab_content_channels"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:visibility="visible">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_gray"
+                android:textSize="11sp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/ch_desc" />
+
+            <!-- Bulk Toggle Buttons (Tümünü Aktif Et & Tümünü Devre Dışı Bırak) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="4dp">
+
+                <Button
+                    android:id="@+id/btn_settings_reset_all"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:layout_weight="1"
+                    android:text="@string/ch_enable_all"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/accent_green"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginRight="4dp" />
+
+                <Button
+                    android:id="@+id/btn_settings_disable_all"
+                    android:layout_width="0dp"
+                    android:layout_height="32dp"
+                    android:layout_weight="1"
+                    android:text="@string/ch_disable_all"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/accent_yellow"
+                    android:background="@drawable/selector_chip" />
+            </LinearLayout>
+
+            <!-- Quick Sorting Presets (A-Z, Kategori, Varsayılan) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="4dp">
+
+                <Button
+                    android:id="@+id/btn_sort_az"
+                    android:layout_width="0dp"
+                    android:layout_height="30dp"
+                    android:layout_weight="1"
+                    android:text="@string/ch_sort_az"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#38BDF8"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginRight="4dp" />
+
+                <Button
+                    android:id="@+id/btn_sort_category"
+                    android:layout_width="0dp"
+                    android:layout_height="30dp"
+                    android:layout_weight="1.2"
+                    android:text="@string/ch_sort_cat"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="#A78BFA"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginRight="4dp" />
+
+                <Button
+                    android:id="@+id/btn_sort_reset"
+                    android:layout_width="0dp"
+                    android:layout_height="30dp"
+                    android:layout_weight="1.1"
+                    android:text="@string/ch_sort_reset"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/text_gray"
+                    android:background="@drawable/selector_chip" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/text_gray"
+                android:textSize="10sp"
+                android:layout_marginBottom="4dp"
+                android:text="@string/ch_tip" />
+
+            <!-- All Channels Settings ListView -->
+            <ListView
+                android:id="@+id/lv_settings_channels"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:descendantFocusability="afterDescendants"
+                android:choiceMode="singleChoice"
+                android:divider="@null"
+                android:dividerHeight="0dp"
+                android:scrollbars="vertical"
+                android:fadingEdge="vertical"
+                android:fadingEdgeLength="14dp" />
+        </LinearLayout>
+
+        <!-- Tab 2: YAYIN KALİTESİ (Default Gone, ScrollView) -->

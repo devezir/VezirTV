@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/layout_settings"
+        android:layout_width="520dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="right"
+        android:background="@drawable/bg_drawer"
+        android:orientation="vertical"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:visibility="gone">
+
+        <!-- Settings Header (Icon + 4 Tabs + Close Button in Single Compact Row) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚙️"
+                android:textSize="16sp"
+                android:layout_marginRight="6dp" />
+
+            <HorizontalScrollView
+                android:id="@+id/hsv_settings_tabs"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:requiresFadingEdge="horizontal"
+                android:fadingEdgeLength="28dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:id="@+id/layout_settings_tabs"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_tab_channels"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_channels"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_white"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_quality"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_quality"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_scale"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_scale"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_sleep"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_sleep"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_audio"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_audio"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_network"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_network"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_epg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_epg"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_backup"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_backup"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginRight="6dp" />
+
+                    <Button
+                        android:id="@+id/btn_tab_about"
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        android:text="@string/tab_about"
+                        android:textSize="11sp"
+                        android:textColor="@color/text_gray"
+                        android:background="@drawable/selector_chip"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <Button
+                android:id="@+id/btn_close_settings_top"
+                style="@style/TvCloseButton"
+                android:layout_marginLeft="6dp"
+                android:textStyle="bold"
+                android:focusable="false"
+                android:focusableInTouchMode="false" />
+        </LinearLayout>
+
+        <!-- Tab 1: KANALLAR (Default Visible) -->
+        <!-- Tab: tab_settings_channels -->
+        <include layout="@layout/tab_settings_channels" />
+
+        <!-- Tab: tab_settings_quality -->
+        <include layout="@layout/tab_settings_quality" />
+
+        <!-- Tab: tab_settings_scale -->
+        <include layout="@layout/tab_settings_scale" />
+
+        <!-- Tab: tab_settings_sleep -->
+        <include layout="@layout/tab_settings_sleep" />
+
+        <!-- Tab: tab_settings_audio -->
+        <include layout="@layout/tab_settings_audio" />
+
+        <!-- Tab: tab_settings_backup -->
+        <include layout="@layout/tab_settings_backup" />
+
+        <!-- Tab: tab_settings_about -->
+        <include layout="@layout/tab_settings_about" />
+
+        <!-- Tab: tab_settings_network -->
+        <include layout="@layout/tab_settings_network" />
+
+        <!-- Tab: tab_settings_epg -->
+        <include layout="@layout/tab_settings_epg" />
+
+
+        <!-- Settings Bottom Bar (Tamam / Kapat) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="6dp">
+
+            <Button
+                android:id="@+id/btn_settings_close"
+                android:layout_width="match_parent"
+                android:layout_height="38dp"
+                android:text="@string/btn_close"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_white"
+                android:background="@drawable/selector_chip" />
+        </LinearLayout>
+    </LinearLayout>

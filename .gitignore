@@ -1,0 +1,68 @@
+# Derleme ara çıktıları
+bin/
+gen/
+obj/
+out/
+out_*/
+base.apk
+base_*.apk
+base_module.zip
+compiled_res.zip
+__pycache__/
+*.pyc
+
+# İmzalama anahtarları ve hassas dosyalar
+keystore/
+*.jks
+*.keystore
+archive.org api keys.txt
+catbox_hash.txt
+*catbox*key*
+r2_credentials.json
+*r2*key*
+pixeldrain_api_key.txt
+*pixeldrain*
+telegram_credentials.json
+telegram_*.txt
+*telegram*
+
+# Gerçek kanal listeleri, tohumlu APK'lar ve eski sürümler (GitHub dışı / yerel)
+playlists/
+channels_master.json
+assets/seed_channels.json
+SafTV_Full.apk
+SafTV.apk
+SafTV.aab
+VezirTV.apk
+VezirTV_Full.apk
+VezirTV.aab
+SafTV_All_Releases_Archive.zip
+KANAL_LISTESI.md
+generate_playlists.py
+__ia_thumb.jpg
+OKUBENI.md
+TANITIM.md
+DEGISIM_GUNLUGU.md
+YOL_HARITASI.md
+releases/
+
+# Özel çalışma, analiz ve kişisel notlar
+*.xlsx
+KONUSMA.md
+*geliştirme notları*
+*gelistirme notlari*
+
+# Yerel dağıtım ve yardımcı betikler
+upload_*.py
+update_user_description.py
+create_banner.py
+
+# Geçici ve medya dosyaları
+~$*
+*.mp4
+*.log
+*.tmp
+health_check_results.json
+test_channels_health.py
+.idea/
+.vscode/

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/tab_content_quality"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="4dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/accent_blue"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:text="@string/q_default_header" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_gray"
+                    android:textSize="11sp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/q_default_desc" />
+
+                <!-- Çift Katmanlı Canlı Durum Rozeti (Seçenek C) -->
+                <LinearLayout
+                    android:id="@+id/card_settings_quality_status"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="#161b22"
+                    android:padding="10dp"
+                    android:layout_marginBottom="12dp">
+
+                    <TextView
+                        android:id="@+id/tv_settings_quality_live_res"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_green"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:text="@string/q_live_placeholder" />
+
+                    <TextView
+                        android:id="@+id/tv_settings_quality_pref_badge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_blue"
+                        android:textSize="11sp"
+                        android:layout_marginTop="3dp"
+                        android:text="@string/q_pref_auto_long" />
+                </LinearLayout>
+
+                <Button
+                    android:id="@+id/btn_set_q_auto"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:text="@string/q_auto_long"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/accent_green"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginBottom="6dp" />
+
+                <Button
+                    android:id="@+id/btn_set_q_1080"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:text="@string/q_1080_long"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_white"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginBottom="6dp" />
+
+                <Button
+                    android:id="@+id/btn_set_q_720"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:text="@string/q_720_long"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_white"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginBottom="6dp" />
+
+                <Button
+                    android:id="@+id/btn_set_q_480"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:text="@string/q_480_long"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_white"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginBottom="6dp" />
+
+                <Button
+                    android:id="@+id/btn_set_q_360"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:text="@string/q_360_long"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_white"
+                    android:background="@drawable/selector_chip"
+                    android:layout_marginBottom="6dp" />
+
+                <Button
+                    android:id="@+id/btn_set_q_audio_only"
+                    android:layout_width="match_parent"
+                    android:layout_height="38dp"
+                    android:text="@string/q_audio_only_long"
+                    android:textSize="12sp"
+                    android:textColor="@color/accent_yellow"
+                    android:background="@drawable/selector_chip" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Tab 3: GÖRÜNÜM & ARAYÜZ ÖLÇEĞİ (Default Gone, ScrollView) -->

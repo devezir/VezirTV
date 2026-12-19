@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/tab_content_network"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="4dp"
+                android:paddingBottom="8dp">
+
+                <!-- 1. KART: AĞ DURUMU VE KOTALI AĞ POLİTİKASI -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_badge"
+                    android:padding="10dp"
+                    android:layout_marginBottom="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_blue"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:text="@string/net_status_header" />
+
+                    <TextView
+                        android:id="@+id/tv_net_current_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_white"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/net_wifi_default" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_gray"
+                        android:textSize="11sp"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/net_metered_policy" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="6dp">
+
+                        <Button
+                            android:id="@+id/btn_net_policy_allow"
+                            android:layout_width="0dp"
+                            android:layout_height="36dp"
+                            android:layout_weight="1"
+                            android:text="@string/net_allow"
+                            android:textSize="11sp"
+                            android:textColor="@color/text_white"
+                            android:background="@drawable/selector_chip"
+                            android:layout_marginRight="4dp" />
+
+                        <Button
+                            android:id="@+id/btn_net_policy_warn"
+                            android:layout_width="0dp"
+                            android:layout_height="36dp"
+                            android:layout_weight="1"
+                            android:text="@string/net_warn"
+                            android:textSize="11sp"
+                            android:textColor="@color/text_gray"
+                            android:background="@drawable/selector_chip"
+                            android:layout_marginRight="4dp" />
+
+                        <Button
+                            android:id="@+id/btn_net_policy_block"
+                            android:layout_width="0dp"
+                            android:layout_height="36dp"
+                            android:layout_weight="1"
+                            android:text="@string/net_block"
+                            android:textSize="11sp"
+                            android:textColor="@color/text_gray"
+                            android:background="@drawable/selector_chip" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 2. KART: VERİ TÜKETİM İSTATİSTİKLERİ -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_badge"
+                    android:padding="10dp"
+                    android:layout_marginBottom="8dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:textColor="@color/accent_green"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:text="@string/net_stats_header" />
+
+                        <Button
+                            android:id="@+id/btn_reset_data_stats"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:text="@string/ch_sort_reset"
+                            android:textSize="11sp"
+                            android:textColor="@color/accent_yellow"
+                            android:background="@drawable/selector_chip"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginTop="8dp">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_gray"
+                                android:textSize="10sp"
+                                android:text="@string/net_speed" />
+
+                            <TextView
+                                android:id="@+id/tv_stat_speed"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_white"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:text="0.0 Mbps" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_gray"
+                                android:textSize="10sp"
+                                android:text="@string/net_session" />
+
+                            <TextView
+                                android:id="@+id/tv_stat_session"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_white"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:text="0 MB" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_gray"
+                                android:textSize="10sp"
+                                android:text="@string/net_today" />
+
+                            <TextView
+                                android:id="@+id/tv_stat_today"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/text_white"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:text="0 MB" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/accent_blue"
+                                android:textSize="10sp"
+                                android:textStyle="bold"
+                                android:text="@string/net_month" />
+
+                            <TextView
+                                android:id="@+id/tv_stat_monthly"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:textColor="@color/accent_blue"
+                                android:textSize="13sp"
+                                android:textStyle="bold"
+                                android:text="0 MB" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- 3. KART: BAĞIMSIZ KOTA LİMİTLERİ (OTURUM / GÜNLÜK / SON 30 GÜN) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_badge"
+                    android:padding="10dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_yellow"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:text="@string/net_quota_header" />
+
+                    <!-- Oturum Kotası Satırı -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="8dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:textColor="@color/text_white"
+                            android:textSize="12sp"
+                            android:text="@string/net_quota_session" />
+
+                        <TextView
+                            android:id="@+id/tv_quota_session_val"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/accent_yellow"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:layout_marginRight="8dp"
+                            android:text="@string/net_off" />
+
+                        <Button
+                            android:id="@+id/btn_set_quota_session"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:text="@string/net_btn_set"
+                            android:textSize="11sp"
+                            android:textColor="@color/text_white"
+                            android:background="@drawable/selector_chip"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp" />
+                    </LinearLayout>
+
+                    <!-- Günlük Kota Satırı -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="6dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:textColor="@color/text_white"
+                            android:textSize="12sp"
+                            android:text="@string/net_quota_daily" />
+
+                        <TextView
+                            android:id="@+id/tv_quota_daily_val"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/accent_yellow"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:layout_marginRight="8dp"
+                            android:text="@string/net_off" />
+
+                        <Button
+                            android:id="@+id/btn_set_quota_daily"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:text="@string/net_btn_set"
+                            android:textSize="11sp"
+                            android:textColor="@color/text_white"
+                            android:background="@drawable/selector_chip"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp" />
+                    </LinearLayout>
+
+                    <!-- Son 30 Günlük Kota Satırı -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="6dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:textColor="@color/text_white"
+                            android:textSize="12sp"
+                            android:text="@string/net_quota_monthly" />
+
+                        <TextView
+                            android:id="@+id/tv_quota_monthly_val"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/accent_yellow"
+                            android:textSize="12sp"
+                            android:textStyle="bold"
+                            android:layout_marginRight="8dp"
+                            android:text="@string/net_off" />
+
+                        <Button
+                            android:id="@+id/btn_set_quota_monthly"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:text="@string/net_btn_set"
+                            android:textSize="11sp"
+                            android:textColor="@color/text_white"
+                            android:background="@drawable/selector_chip"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Tab 9: ELEKTRONİK PROGRAM REHBERİ (EPG) (Default Gone, ScrollView) -->

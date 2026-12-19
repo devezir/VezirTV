@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Örnek Kanal 1",
+    "category": "Ulusal",
+    "url": "https://example.com/yayin1.m3u8"
+  },
+  {
+    "id": 2,
+    "name": "Örnek Kanal 2",
+    "category": "Haber",
+    "url": "https://example.com/yayin2.m3u8"
+  }
+]

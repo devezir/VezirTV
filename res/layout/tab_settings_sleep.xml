@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+        <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            android:id="@+id/tab_content_sleep"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="4dp"
+                android:paddingBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:textColor="@color/accent_blue"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        android:text="@string/sleep_header" />
+
+                    <TextView
+                        android:id="@+id/tv_sleep_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/accent_yellow"
+                        android:textSize="11sp"
+                        android:textStyle="bold"
+                        android:text="@string/sleep_off" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/text_gray"
+                    android:textSize="11sp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/sleep_desc" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="6dp">
+
+                    <Button
+                        android:id="@+id/btn_sleep_off"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/sleep_off"
+                        android:textStyle="bold"
+                        android:textColor="@color/accent_green"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_sleep_15"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/sleep_15"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_sleep_30"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/sleep_30" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_sleep_60"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/sleep_60"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_sleep_90"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/sleep_90"
+                        android:layout_marginRight="4dp" />
+
+                    <Button
+                        android:id="@+id/btn_sleep_120"
+                        style="@style/TvSettingsButton.Row"
+                        android:text="@string/sleep_120" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Tab 5: ARKA PLANDA SES MODU (Default Gone, ScrollView) -->

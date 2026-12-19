@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ornek1" group-title="Ulusal",Örnek Kanal 1
+https://example.com/yayin1.m3u8
+#EXTINF:-1 tvg-id="ornek2" group-title="Haber",Örnek Kanal 2
+https://example.com/yayin2.m3u8
