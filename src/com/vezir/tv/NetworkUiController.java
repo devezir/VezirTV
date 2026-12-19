@@ -232,7 +232,7 @@ public class NetworkUiController {
             String typeName = dataUsageManager.getNetworkTypeName();
             boolean isMetered = dataUsageManager.isNetworkMetered();
             String icon = dataUsageManager.getNetworkIcon();
-            String status = icon + " " + typeName + (isMetered ? activity.getString(R.string.net_tag_metered) : activity.getString(R.string.net_tag_unmetered));
+            String status = icon + " " + typeName + " " + (isMetered ? activity.getString(R.string.net_tag_metered).trim() : activity.getString(R.string.net_tag_unmetered).trim());
             tvNetCurrentStatus.setText(status);
             tvNetCurrentStatus.setTextColor(isMetered ? AppColors.WARNING_AMBER : Color.WHITE);
         }
