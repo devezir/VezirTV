@@ -91,7 +91,7 @@
     <string name="osd_desc">Kanal bilgi çubuğu ve ekran kontrollerinin otomatik kapanma süresi.</string>
     <string name="osd_manual">Süresiz (Manuel)</string>
     <string name="sleep_header">UYKU ZAMANLAYICISI (SLEEP TIMER):</string>
-    <string name="sleep_desc">Süre dolduğunda yayını durdurur ve Saf TV\'yi otomatik olarak kapatır.</string>
+    <string name="sleep_desc">Süre dolduğunda yayını durdurur ve Vezir TV\'yi otomatik olarak kapatır.</string>
     <string name="sleep_off">● Kapalı</string>
     <string name="no_internet">İnternet Bağlantısı Kesildi!</string>
     <string name="brand_title">📺 VEZİR TV</string>

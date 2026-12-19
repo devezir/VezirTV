@@ -91,7 +91,7 @@
     <string name="osd_desc">Auto-hide duration for the channel info bar and controls.</string>
     <string name="osd_manual">Manual (Always On)</string>
     <string name="sleep_header">SLEEP TIMER:</string>
-    <string name="sleep_desc">Stops playback and closes Saf TV automatically when time runs out.</string>
+    <string name="sleep_desc">Stops playback and closes Vezir TV automatically when time runs out.</string>
     <string name="sleep_off">● Off</string>
     <string name="no_internet">No Internet Connection!</string>
     <string name="brand_title">📺 VEZİR TV</string>

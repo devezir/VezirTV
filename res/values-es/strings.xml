@@ -91,7 +91,7 @@
     <string name="osd_desc">Tiempo de ocultación automática.</string>
     <string name="osd_manual">Manual</string>
     <string name="sleep_header">TEMPORIZADOR DE APAGADO:</string>
-    <string name="sleep_desc">Cierra Saf TV automáticamente al terminar el tiempo.</string>
+    <string name="sleep_desc">Cierra Vezir TV automáticamente al terminar el tiempo.</string>
     <string name="sleep_off">● Desactivado</string>
     <string name="no_internet">¡Sin conexión a Internet!</string>
     <string name="brand_title">📺 VEZIR TV</string>

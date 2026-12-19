@@ -91,7 +91,7 @@
     <string name="osd_desc">频道信息栏自动隐藏时间。</string>
     <string name="osd_manual">手动</string>
     <string name="sleep_header">睡眠定时器:</string>
-    <string name="sleep_desc">倒计时结束后自动关闭 Saf TV。</string>
+    <string name="sleep_desc">倒计时结束后自动关闭 Vezir TV。</string>
     <string name="sleep_off">● 关闭</string>
     <string name="no_internet">网络连接已断开！</string>
     <string name="brand_title">📺 VEZIR TV</string>
